@@ -1,0 +1,7 @@
+FROM python:3.9-slim
+WORKDIR /app
+COPY assemblers/requirements.txt .
+RUN pip install -r requirements.txt
+COPY assemblers/ .
+EXPOSE 5000
+CMD ["python", "control/assembler.py"]
