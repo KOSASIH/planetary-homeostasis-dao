@@ -133,4 +133,3 @@ MIT License. See LICENSE for details.
 - Docs: [Whitepaper](./docs/whitepaper.md)
 
 *Building the future of economics—one entropy unit at a time.*
-```
