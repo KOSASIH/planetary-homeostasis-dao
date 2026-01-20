@@ -1,0 +1,169 @@
+{
+  "blueprintId": "water-purifier-v1.0",
+  "name": "Portable Water Purifier",
+  "description": "A compact device that purifies contaminated water using nano-filters and UV assembly, reducing local entropy by 500 ERU per unit.",
+  "version": "1.0",
+  "author": "PHD Assembler Team",
+  "created": "2023-10-01T00:00:00Z",
+  "hash": "0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890",  // SHA-256 of blueprint for integrity
+  "entropyCost": 300,  // ERU required for assembly
+  "massKg": 0.5,  // Total mass
+  "dimensions": {
+    "lengthCm": 10,
+    "widthCm": 5,
+    "heightCm": 5
+  },
+  "molecularWeight": 18.015,  // Average for water-based components
+  "materials": {
+    "primary": {
+      "waterMolecules": {
+        "atoms": {
+          "hydrogen": 2,
+          "oxygen": 1
+        },
+        "quantity": 1e24,  // Avogadro's number scaled
+        "source": "localAtmosphere"
+      },
+      "carbonNanotubes": {
+        "atoms": {
+          "carbon": 6
+        },
+        "quantity": 1e20,
+        "source": "recycledPlastics"
+      }
+    },
+    "secondary": {
+      "siliconDioxide": {
+        "atoms": {
+          "silicon": 1,
+          "oxygen": 2
+        },
+        "quantity": 5e22,
+        "source": "sandDeposits"
+      },
+      "titaniumDioxide": {
+        "atoms": {
+          "titanium": 1,
+          "oxygen": 2
+        },
+        "quantity": 1e21,
+        "source": "mineralSensors"
+      }
+    }
+  },
+  "energyRequirements": {
+    "assemblyEnergyJoules": 150000,  // Total energy for fabrication
+    "efficiencyFactor": 0.85,  // 85% conversion to negentropy
+    "powerSource": "solarOrFusion",  // Preferred for low-entropy
+    "wasteHeat": 22500  // Joules dissipated as entropy
+  },
+  "assemblySteps": [
+    {
+      "stepId": 1,
+      "name": "Nano-Filter Synthesis",
+      "description": "Assemble carbon nanotube membranes at molecular level.",
+      "durationSeconds": 120,
+      "energyJoules": 50000,
+      "tools": ["molecularAssembler", "laserEtcher"],
+      "physicsModel": {
+        "type": "quantumMechanics",
+        "equations": ["Schrödinger equation for bonding"],
+        "simulationParams": {
+          "temperatureK": 300,
+          "pressurePa": 101325
+        }
+      },
+      "safety": {
+        "hazards": ["nanoparticleRelease"],
+        "mitigations": ["containedChamber", "AI monitoring"]
+      }
+    },
+    {
+      "stepId": 2,
+      "name": "UV Sterilization Core",
+      "description": "Integrate titanium dioxide for photocatalytic UV generation.",
+      "durationSeconds": 90,
+      "energyJoules": 30000,
+      "tools": ["3DAssembler", "energyInjector"],
+      "physicsModel": {
+        "type": "electromagnetic",
+        "equations": ["Maxwell's equations for UV propagation"],
+        "simulationParams": {
+          "wavelengthNm": 254,
+          "intensityWatts": 10
+        }
+      },
+      "safety": {
+        "hazards": ["UV radiation"],
+        "mitigations": ["shielding", "auto-shutdown"]
+      }
+    },
+    {
+      "stepId": 3,
+      "name": "Housing Fabrication",
+      "description": "Build outer casing from silicon dioxide composites.",
+      "durationSeconds": 60,
+      "energyJoules": 20000,
+      "tools": ["macroAssembler", "thermalBinder"],
+      "physicsModel": {
+        "type": "thermodynamics",
+        "equations": ["Heat transfer for bonding"],
+        "simulationParams": {
+          "thermalConductivity": 1.4,
+          "meltingPointK": 1700
+        }
+      },
+      "safety": {
+        "hazards": ["highTemperature"],
+        "mitigations": ["coolingSystems"]
+      }
+    },
+    {
+      "stepId": 4,
+      "name": "Integration and Testing",
+      "description": "Combine components and run entropy reduction test.",
+      "durationSeconds": 30,
+      "energyJoules": 10000,
+      "tools": ["AIValidator", "sensorSuite"],
+      "physicsModel": {
+        "type": "fluidDynamics",
+        "equations": ["Navier-Stokes for water flow"],
+        "simulationParams": {
+          "flowRateLPerMin": 2,
+          "efficiencyPercent": 99.9
+        }
+      },
+      "safety": {
+        "hazards": ["contamination"],
+        "mitigations": ["sterileEnvironment"]
+      }
+    }
+  ],
+  "performanceMetrics": {
+    "purificationRate": "2 liters per minute",
+    "efficiency": "99.99% contaminant removal",
+    "lifetimeCycles": 10000,
+    "entropyReductionPerUse": 0.05  // ERU per liter purified
+  },
+  "environmentalImpact": {
+    "carbonFootprintKgCO2": 0.1,  // Near-zero due to local assembly
+    "resourceDepletionIndex": 0.05,  // Low impact
+    "recyclability": 95  // Percent reusable atoms
+  },
+  "aiOptimizations": {
+    "predictiveMaintenance": true,
+    "adaptiveAssembly": "Adjusts for local entropy levels",
+    "learningModel": "Reinforcement learning for efficiency"
+  },
+  "legalAndEthical": {
+    "compliance": "PHD Entropy Standards v2.0",
+    "openSource": true,
+    "ethicalConsiderations": "Ensures equitable access to clean water"
+  },
+  "changelog": [
+    {
+      "version": "1.0",
+      "changes": "Initial release with full nano-assembly support"
+    }
+  ]
+}
