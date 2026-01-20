@@ -1,6 +1,39 @@
 # planetary-homeostasis-dao
 Planetary Homeostasis DAO, a Web4 super-governance system that connects global economic policy directly to physical resource sensors and matter-assemblers.
 
+[![Solidity](https://img.shields.io/badge/Solidity-0.8.19-blue?logo=solidity)](https://soliditylang.org/)
+[![Ethereum](https://img.shields.io/badge/Ethereum-Network-blue?logo=ethereum)](https://ethereum.org/)
+[![Hardhat](https://img.shields.io/badge/Hardhat-2.12.0-yellow?logo=hardhat)](https://hardhat.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-18.x-green?logo=node.js)](https://nodejs.org/)
+[![Express](https://img.shields.io/badge/Express-4.x-lightgrey?logo=express)](https://expressjs.com/)
+[![React](https://img.shields.io/badge/React-18.x-blue?logo=react)](https://reactjs.org/)
+[![Web3.js](https://img.shields.io/badge/Web3.js-1.9.x-orange?logo=web3.js)](https://web3js.readthedocs.io/)
+[![Python](https://img.shields.io/badge/Python-3.9+-blue?logo=python)](https://www.python.org/)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-2.12.0-orange?logo=tensorflow)](https://www.tensorflow.org/)
+[![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.3.0-orange?logo=scikit-learn)](https://scikit-learn.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-2.0.3-blue?logo=pandas)](https://pandas.pydata.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-1.24.3-blue?logo=numpy)](https://numpy.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-3.7.1-orange?logo=matplotlib)](https://matplotlib.org/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter)](https://jupyter.org/)
+[![MQTT](https://img.shields.io/badge/MQTT-3.1.1-blue?logo=mqtt)](https://mqtt.org/)
+[![Paho MQTT](https://img.shields.io/badge/Paho--MQTT-1.6.1-green?logo=paho)](https://www.eclipse.org/paho/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-5.0-green?logo=mongodb)](https://www.mongodb.com/)
+[![Mongoose](https://img.shields.io/badge/Mongoose-6.x-red?logo=mongoose)](https://mongoosejs.com/)
+[![Docker](https://img.shields.io/badge/Docker-20.x-blue?logo=docker)](https://www.docker.com/)
+[![Docker Compose](https://img.shields.io/badge/Docker%20Compose-3.8-blue?logo=docker)](https://docs.docker.com/compose/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-Workflows-black?logo=github-actions)](https://github.com/features/actions)
+[![Chart.js](https://img.shields.io/badge/Chart.js-4.x-red?logo=chart.js)](https://www.chartjs.org/)
+[![Material-UI](https://img.shields.io/badge/Material--UI-5.x-blue?logo=material-ui)](https://mui.com/)
+[![Axios](https://img.shields.io/badge/Axios-1.x-blue?logo=axios)](https://axios-http.com/)
+[![Socket.io](https://img.shields.io/badge/Socket.io-4.x-black?logo=socket.io)](https://socket.io/)
+[![Flask](https://img.shields.io/badge/Flask-2.x-lightgrey?logo=flask)](https://flask.palletsprojects.com/)
+[![OpenZeppelin](https://img.shields.io/badge/OpenZeppelin-4.x-red?logo=openzeppelin)](https://openzeppelin.com/)
+[![Slither](https://img.shields.io/badge/Slither-Security-blue?logo=slither)](https://github.com/crytic/slither)
+[![ESLint](https://img.shields.io/badge/ESLint-8.x-purple?logo=eslint)](https://eslint.org/)
+[![Prettier](https://img.shields.io/badge/Prettier-2.x-pink?logo=prettier)](https://prettier.io/)
+[![Black](https://img.shields.io/badge/Black-Code%20Formatter-black?logo=black)](https://black.readthedocs.io/)
+[![pytest](https://img.shields.io/badge/pytest-7.x-green?logo=pytest)](https://pytest.org/)
+
 # Planetary Homeostasis DAO
 
 **The End of Scarcity Economics: A Web4 Super-Governance System**
