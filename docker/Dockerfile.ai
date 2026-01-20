@@ -1,0 +1,4 @@
+FROM tensorflow/serving:2.12.0
+COPY ai-models/models/entropy_predictor /models/entropy_predictor/1
+ENV MODEL_NAME=entropy_predictor
+EXPOSE 8501
