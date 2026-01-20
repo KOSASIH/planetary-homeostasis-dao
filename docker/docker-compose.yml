@@ -1,0 +1,126 @@
+version: '3.8'
+
+services:
+  # Blockchain simulator (Ganache for local Ethereum)
+  ganache:
+    image: trufflesuite/ganache-cli:latest
+    ports:
+      - "8545:8545"
+    command: --deterministic --accounts 10 --defaultBalanceEther 1000
+    networks:
+      - homeostasis-net
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8545"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # MQTT Broker for sensor data
+  mqtt-broker:
+    image: eclipse-mosquitto:2.0
+    ports:
+      - "1883:1883"
+      - "9001:9001"
+    volumes:
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf  # Custom config for auth
+    networks:
+      - homeostasis-net
+
+  # Backend API
+  backend:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.backend
+    ports:
+      - "3001:3001"
+    environment:
+      - BLOCKCHAIN_RPC=http://ganache:8545
+      - DAO_CONTRACT_ADDRESS=0xYourDeployedAddress  # Update after deployment
+      - MQTT_BROKER=mqtt-broker:1883
+      - JWT_SECRET=super-secret-key
+    depends_on:
+      ganache:
+        condition: service_healthy
+      mqtt-broker:
+        condition: service_started
+    networks:
+      - homeostasis-net
+    volumes:
+      - ../backend:/app
+      - ../ai-models:/app/ai-models
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3001/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Frontend React App
+  frontend:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - REACT_APP_BACKEND_URL=http://backend:3001
+      - REACT_APP_DAO_CONTRACT=0xYourDeployedAddress
+    depends_on:
+      - backend
+    networks:
+      - homeostasis-net
+    volumes:
+      - ../frontend:/app
+
+  # AI Model Server (TensorFlow Serving)
+  ai-server:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.ai
+    ports:
+      - "8501:8501"
+    volumes:
+      - ../ai-models/models:/models
+    networks:
+      - homeostasis-net
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8501/v1/models/entropy_predictor"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Assembler Control
+  assembler:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.assembler
+    ports:
+      - "5000:5000"
+    environment:
+      - BLOCKCHAIN_RPC=http://ganache:8545
+      - DAO_CONTRACT_ADDRESS=0xYourDeployedAddress
+    depends_on:
+      - ganache
+    networks:
+      - homeostasis-net
+    volumes:
+      - ../assemblers:/app
+
+  # Database for logs/persistence (optional)
+  db:
+    image: mongo:5.0
+    ports:
+      - "27017:27017"
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=admin
+      - MONGO_INITDB_ROOT_PASSWORD=password
+    networks:
+      - homeostasis-net
+    volumes:
+      - db_data:/data/db
+
+volumes:
+  db_data:
+
+networks:
+  homeostasis-net:
+    driver: bridge
