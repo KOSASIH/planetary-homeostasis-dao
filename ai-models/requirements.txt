@@ -14,7 +14,7 @@ seaborn==0.12.2  # Statistical visualizations for anomaly detection
 # Integration and Communication
 requests==2.31.0  # HTTP calls to backend APIs for feedback loops
 paho-mqtt==1.6.1  # MQTT client for real-time sensor data ingestion
-flask==2.3.3  # Lightweight server for model serving (alternative to TensorFlow Serving)
+flask==3.1.3  # Lightweight server for model serving (alternative to TensorFlow Serving)
 
 # Experimentation and Monitoring
 jupyter==1.0.0  # Notebook environment for model prototyping
