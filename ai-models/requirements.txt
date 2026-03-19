@@ -19,7 +19,7 @@ flask==2.3.3  # Lightweight server for model serving (alternative to TensorFlow 
 # Experimentation and Monitoring
 jupyter==1.0.0  # Notebook environment for model prototyping
 tensorboard==2.12.0  # Real-time monitoring of training and predictions
-mlflow==2.4.1  # Experiment tracking and model versioning
+mlflow==3.9.0rc0  # Experiment tracking and model versioning
 
 # Advanced Features
 onnx==1.14.0  # Model export for cross-platform deployment
