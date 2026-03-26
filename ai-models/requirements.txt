@@ -12,7 +12,7 @@ plotly==5.15.0  # Interactive charts for real-time dashboards
 seaborn==0.12.2  # Statistical visualizations for anomaly detection
 
 # Integration and Communication
-requests==2.31.0  # HTTP calls to backend APIs for feedback loops
+requests==2.33.0  # HTTP calls to backend APIs for feedback loops
 paho-mqtt==1.6.1  # MQTT client for real-time sensor data ingestion
 flask==2.3.3  # Lightweight server for model serving (alternative to TensorFlow Serving)
 
