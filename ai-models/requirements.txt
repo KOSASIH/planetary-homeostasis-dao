@@ -22,7 +22,7 @@ tensorboard==2.12.0  # Real-time monitoring of training and predictions
 mlflow==2.4.1  # Experiment tracking and model versioning
 
 # Advanced Features
-onnx==1.14.0  # Model export for cross-platform deployment
+onnx==1.21.0rc1  # Model export for cross-platform deployment
 onnxruntime==1.15.0  # Inference engine for optimized predictions
 joblib==1.3.2  # Model serialization and parallel processing
 scipy==1.11.1  # Advanced math for thermodynamic entropy calculations
