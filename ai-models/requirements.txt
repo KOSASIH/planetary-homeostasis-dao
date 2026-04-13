@@ -36,6 +36,6 @@ tqdm==4.65.0  # Progress bars for long training runs
 qiskit==0.43.0  # Quantum computing for advanced entropy modeling (if quantum sensors added)
 
 # Development and Testing
-pytest==7.4.0  # Unit testing for AI scripts
+pytest==9.0.3  # Unit testing for AI scripts
 black==23.7.0  # Code formatting
 flake8==6.0.0  # Linting
