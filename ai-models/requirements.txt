@@ -1,7 +1,7 @@
 # Core AI/ML Libraries
 tensorflow==2.12.0  # Deep learning framework with LSTM support for time-series entropy prediction
 tensorflow-gpu==2.12.0  # GPU acceleration for large-scale training (optional, install if CUDA available)
-keras==2.12.0  # High-level API for building neural networks
+keras==3.13.2  # High-level API for building neural networks
 scikit-learn==1.3.0  # Preprocessing, scaling, and evaluation metrics
 pandas==2.0.3  # Data manipulation for sensor datasets
 numpy==1.24.3  # Numerical computations, including physics simulations
