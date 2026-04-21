@@ -28,7 +28,7 @@ joblib==1.3.2  # Model serialization and parallel processing
 scipy==1.11.1  # Advanced math for thermodynamic entropy calculations
 
 # Utilities and Logging
-python-dotenv==1.0.0  # Environment variable management
+python-dotenv==1.2.2  # Environment variable management
 logging  # Built-in, no install needed
 tqdm==4.65.0  # Progress bars for long training runs
 
